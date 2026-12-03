@@ -38,3 +38,15 @@ cd Flower-lily
 
 Open `lily.html` in your browser.
 
+Alternatively, use the VS Code Live Server extension.
+
+**No additional dependencies or build tools required.**
+
+## 🎮 Controls
+
+| Action | Control |
+|---|---|
+| Change viewing perspective | Move mouse |
+| Pause animation | Spacebar |
+| Resume animation | Spacebar |
+
