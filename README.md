@@ -8,3 +8,13 @@ An artistic 3D flower visualization built with **HTML, CSS, JavaScript, and WebG
 - 🎨 **Particle-Based Rendering** — Flowers are constructed using thousands of rendered points.
 - 🌊 **Smooth Animation** — Subtle organic movement and shimmering effects.
 - 🖱️ **Interactive Experience** — Move your mouse to influence the flower's perspective.
+- ⏯️ **Animation Control** — Press `Space` to pause or resume the animation.
+- 📱 **Responsive Canvas** — Adapts to different screen sizes.
+- 🖤 **Minimal Dark Background** — Focuses attention on the flower.
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (Vanilla JS)
+- WebGL
