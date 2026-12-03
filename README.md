@@ -28,3 +28,13 @@ An artistic 3D flower visualization built with **HTML, CSS, JavaScript, and WebG
 git clone https://github.com/PALLAB2005/Flower-lily.git
 ```
 
+### 2. Open the Project
+
+```bash
+cd Flower-lily
+```
+
+### 3. Run Locally
+
+Open `lily.html` in your browser.
+
