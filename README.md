@@ -59,3 +59,13 @@ Flower-lily/
 └── lily.html
 ```
 
+## 🌷 Project Inspiration
+
+This project explores how creative coding and WebGL can turn mathematical calculations, particle rendering, and animation into digital art.
+
+It represents the idea that code is not just about functionality — it can also be a medium for creativity and visual expression.
+
+## 👨‍💻 Author
+
+**Pallab Bag**
+
