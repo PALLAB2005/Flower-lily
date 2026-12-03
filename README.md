@@ -69,3 +69,10 @@ It represents the idea that code is not just about functionality — it can also
 
 **Pallab Bag**
 
+- GitHub: [@PALLAB2005](https://github.com/PALLAB2005)
+
+---
+
+⭐ If you like this project, consider giving it a star!
+
+**Made with ❤️ and Code.**
