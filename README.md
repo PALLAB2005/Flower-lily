@@ -65,7 +65,7 @@ This project explores how creative coding and WebGL can turn mathematical calcul
 
 It represents the idea that code is not just about functionality — it can also be a medium for creativity and visual expression.
 
-## 👨‍💻 Author
+## 👨‍💻 Author:
 
 **Pallab Bag**
 
