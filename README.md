@@ -22,7 +22,7 @@ An artistic 3D flower visualization built with **HTML, CSS, JavaScript, and WebG
 
 ## 🚀 Getting Started
 
-### 1. Clone the Repository
+### 1. Clone the Repository:
 
 ```bash
 git clone https://github.com/PALLAB2005/Flower-lily.git
