@@ -20,7 +20,7 @@ An artistic 3D flower visualization built with **HTML, CSS, JavaScript, and WebG
 - WebGL
 - GLSL Shaders
 
-## 🚀 Getting Started
+## 🚀 Getting Started:
 
 ### 1. Clone the Repository:
 
