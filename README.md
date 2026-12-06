@@ -34,7 +34,7 @@ git clone https://github.com/PALLAB2005/Flower-lily.git
 cd Flower-lily
 ```
 
-### 3. Run Locally
+### 3. Run Locally:
 
 Open `lily.html` in your browser.
 
