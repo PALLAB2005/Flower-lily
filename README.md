@@ -42,7 +42,7 @@ Alternatively, use the VS Code Live Server extension.
 
 **No additional dependencies or build tools required.**
 
-## 🎮 Controls
+## 🎮 Controls:
 
 | Action | Control |
 |---|---|
