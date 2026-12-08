@@ -59,7 +59,7 @@ Flower-lily/
 └── lily.html
 ```
 
-## 🌷 Project Inspiration
+## 🌷 Project Inspiration:
 
 This project explores how creative coding and WebGL can turn mathematical calculations, particle rendering, and animation into digital art.
 
