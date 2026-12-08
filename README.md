@@ -50,7 +50,7 @@ Alternatively, use the VS Code Live Server extension.
 | Pause animation | Spacebar |
 | Resume animation | Spacebar |
 
-## 📁 Project Structure
+## 📁 Project Structure:
 
 ```text
 Flower-lily/
