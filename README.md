@@ -12,7 +12,7 @@ An artistic 3D flower visualization built with **HTML, CSS, JavaScript, and WebG
 - 📱 **Responsive Canvas** — Adapts to different screen sizes.
 - 🖤 **Minimal Dark Background** — Focuses attention on the flower.
 
-## 🛠️ Technologies Used:
+## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
